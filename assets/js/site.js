@@ -130,6 +130,26 @@ async function publicationEntries(localEntries) {
   }
 }
 
+function enableOutputFilter(container, teams) {
+  const filter = document.querySelector('.output-filter');
+  if (!filter || !teams.length) return;
+  const select = filter.querySelector('select');
+  for (const team of teams) {
+    const option = append(select, 'option', team.name, '', team.name_en);
+    option.value = team.id;
+  }
+  const results = [...container.querySelectorAll('article')];
+  const empty = append(container, 'p', '该团队暂无已公开成果。', 'empty', 'No public outputs for this team yet.');
+  empty.hidden = true;
+  select.addEventListener('change', () => {
+    for (const card of results) {
+      card.hidden = Boolean(select.value) && !card.dataset.teams.split(' ').includes(select.value);
+    }
+    empty.hidden = results.some(card => !card.hidden);
+  });
+  filter.hidden = false;
+}
+
 function enableDatasetFilter(container) {
   const form = document.querySelector('.dataset-search');
   form.hidden = false;
@@ -161,13 +181,23 @@ for (const container of document.querySelectorAll('[data-list], [data-source]'))
     const ordered = ['events', 'news', 'publications'].includes(key)
       ? [...entries].sort((a, b) => (b.date || '').localeCompare(a.date || ''))
       : entries;
+    const teams = key === 'publications'
+      ? await load(new URL('teams.json', base).href).catch(() => [])
+      : [];
     for (const entry of ordered.slice(0, Number(container.dataset.limit) || ordered.length)) {
       const card = document.createElement('article');
       if (key === 'teams') renderTeam(card, entry, Boolean(document.querySelector('.hero')));
       else renderEntry(card, entry);
+      if (key === 'publications') {
+        const ids = Array.isArray(entry.teamIds) ? entry.teamIds : [];
+        const credited = teams.filter(team => ids.includes(team.id));
+        card.dataset.teams = ids.join(' ');
+        append(card, 'p', credited.map(team => team.name).join('、'), '', credited.map(team => team.name_en || team.name).join(' · '));
+      }
       if (key === 'datasets') card.dataset.search = Object.values(entry).join(' ').toLowerCase();
       container.append(card);
     }
+    if (key === 'publications') enableOutputFilter(container, teams);
     if (key === 'datasets') {
       append(container, 'p', '没有匹配的数据集。', 'empty search-empty', 'No matching datasets.').hidden = true;
       enableDatasetFilter(container);

@@ -1,6 +1,6 @@
 # 厦门大学丨呼吸基础-临床交流
 
-默认显示英文，页眉可一键切换中英文。各栏目在 pages 目录中有独立 HTML，栏目数据在 data 目录中分别维护。机构、PI 和项目资料确认后再填写。
+网站包含主页、研究、团队、成果、事件、学术交流、联系合作七个栏目。成果独立展示，临床项目归入「研究」。默认显示英文，页眉可一键切换中英文。各栏目在 pages 目录中有独立 HTML，栏目数据在 data 目录中分别维护。机构、PI 和项目资料确认后再填写。
 
 ## 填写资料
 
@@ -10,7 +10,7 @@
 | `data/research.json` | 在 `basic` 和 `clinical` 中维护研究方向，条目包含 `title` 和 `description`。首页的两句研究概览可在 `index.html` 修改。 |
 | `data/news.json` | 团队新闻，支持标题、日期、类别、摘要和原文链接。 |
 | `data/events.json` | 学术活动，支持标题、日期、类别、摘要、报告人、地点及报名或详情链接。 |
-| `data/publications.json` | 学术成果，填写标题、日期、类别、摘要、引用信息（`citation`）及 DOI、PubMed 或成果详情链接（`url`）。首页显示最近三条。 |
+| `data/publications.json` | 学术成果，填写标题、日期、类别、摘要、引用信息（`citation`）及 DOI、PubMed 或成果详情链接（`url`）。首页显示最近三条。可选填 `teamIds`，值为 `data/teams.json` 中的团队 ID 数组，例如 `["medical-school","department-1"]`，多个团队可共同署名。成果页按这些团队筛选。 |
 | `data/clinical-projects.json` | 已确认的临床项目，可填写标题、摘要、日期和公开链接。 |
 | `data/datasets.json` | 来自公开来源、经确认可列出的数据集，可填写标题、摘要、类型、关键词及来源链接。公共数据资源页支持在已收录目录内筛选。 |
 | `data/contacts.json` | 对外合作方向、联系人与公开邮箱。 |
@@ -29,7 +29,7 @@
 
 默认使用各栏目的本地 JSON。若有已审核的自动成果来源，将 `data/integrations.json` 中的 `publicationFeed` 指向同源 JSON 文件或支持跨域读取的 HTTPS JSON 地址。该地址应返回与 `data/publications.json` 同结构的数组。站点加载时合并数据，重复标识以手动维护条目为准，数据源不可用时继续显示本地条目。当前未配置外部来源。
 
-公共数据检索对已收入 `data/datasets.json` 的条目执行本地关键词筛选，全文包括双语标题、摘要和关键词字段。当前目录为空，可直接录入公开数据，不需要服务端。
+预留的公共数据检索可对已收入 `data/datasets.json` 的条目执行本地关键词筛选，全文包括双语标题、摘要和关键词字段。当前发布版保留数据和检索代码，预留将来接入研究页。
 
 ## 本地预览与发布
 

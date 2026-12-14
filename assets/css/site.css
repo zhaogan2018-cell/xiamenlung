@@ -84,3 +84,5 @@ html[lang="zh-CN"] .brand,.footer-lockup strong[lang="zh-CN"]{
 }
 .footer-lockup strong[lang="zh-CN"]{font-size:clamp(16px,1.8vw,22px);line-height:1.35}
 .footer-wordmark-en{font-weight:640;letter-spacing:.028em;line-height:1.4}
+.output-filter:not([hidden]){display:flex;align-items:center;gap:12px;margin-bottom:20px;flex-wrap:wrap}
+.output-filter select{font:inherit;color:var(--ink);background:#fff;padding:7px 28px 7px 10px;border:1px solid #7d95a9}

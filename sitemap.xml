@@ -1,15 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://xiamenlung.com/</loc></url>
-  <url><loc>https://xiamenlung.com/pages/about.html</loc></url>
-  <url><loc>https://xiamenlung.com/pages/atlas.html</loc></url>
-  <url><loc>https://xiamenlung.com/pages/clinical.html</loc></url>
-  <url><loc>https://xiamenlung.com/pages/collaboration.html</loc></url>
-  <url><loc>https://xiamenlung.com/pages/events.html</loc></url>
-  <url><loc>https://xiamenlung.com/pages/news.html</loc></url>
-  <url><loc>https://xiamenlung.com/pages/opportunities.html</loc></url>
-  <url><loc>https://xiamenlung.com/pages/people.html</loc></url>
-  <url><loc>https://xiamenlung.com/pages/publications.html</loc></url>
   <url><loc>https://xiamenlung.com/pages/research.html</loc></url>
-  <url><loc>https://xiamenlung.com/pages/resources.html</loc></url>
+  <url><loc>https://xiamenlung.com/pages/people.html</loc></url>
+  <url><loc>https://xiamenlung.com/pages/news.html</loc></url>
+  <url><loc>https://xiamenlung.com/pages/events.html</loc></url>
+  <url><loc>https://xiamenlung.com/pages/collaboration.html</loc></url>
+  <url><loc>https://xiamenlung.com/pages/publications.html</loc></url>
 </urlset>
