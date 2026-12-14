@@ -1,0 +1,36 @@
+{
+  "basic": [
+    {
+      "title": "肺组织稳态与损伤修复",
+      "description": "肺组织如何应对损伤并维持结构与功能。",
+      "title_en": "Lung Tissue Homeostasis and Repair",
+      "description_en": "How lung tissue responds to injury and maintains its structure and function."
+    },
+    {
+      "title": "肺血管生物学",
+      "description": "肺血管内皮与微环境在疾病中的变化。",
+      "title_en": "Pulmonary Vascular Biology",
+      "description_en": "Changes in pulmonary vascular endothelium and its microenvironment during disease."
+    },
+    {
+      "title": "免疫与炎症",
+      "description": "免疫细胞与肺组织互作如何影响疾病进展。",
+      "title_en": "Immunity and Inflammation",
+      "description_en": "How interactions between immune cells and lung tissue shape disease progression."
+    }
+  ],
+  "clinical": [
+    {
+      "title": "疾病表型与临床队列",
+      "description": "围绕临床分型、自然病程和预后开展研究。",
+      "title_en": "Disease Phenotypes and Clinical Cohorts",
+      "description_en": "Clinical phenotypes, natural history, and prognosis."
+    },
+    {
+      "title": "诊疗评估与转化研究",
+      "description": "探索临床指标、诊疗路径和机制发现的转化价值。",
+      "title_en": "Clinical Evaluation and Translational Research",
+      "description_en": "Clinical measures, care pathways, and the application of mechanistic findings."
+    }
+  ]
+}

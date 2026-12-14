@@ -1,0 +1,72 @@
+[
+  {
+    "id": "medical-school",
+    "name": "基础研究课题组",
+    "unit": "单位待确认",
+    "description": "填写课题组的研究方向、代表性课题和合作基础。",
+    "members": [],
+    "name_en": "Basic Research Group",
+    "unit_en": "Affiliation pending confirmation",
+    "description_en": "Add research interests, representative projects, and areas for collaboration."
+  },
+  {
+    "id": "department-1",
+    "name": "拟合作科室 01",
+    "unit": "单位待确认",
+    "description": "填写科室正式名称、研究方向和临床研究特色。",
+    "members": [],
+    "name_en": "Proposed Clinical Department 01",
+    "unit_en": "Affiliation pending confirmation",
+    "description_en": "Add the department name, research interests, and clinical research focus."
+  },
+  {
+    "id": "department-2",
+    "name": "拟合作科室 02",
+    "unit": "单位待确认",
+    "description": "填写科室正式名称、研究方向和临床研究特色。",
+    "members": [],
+    "name_en": "Proposed Clinical Department 02",
+    "unit_en": "Affiliation pending confirmation",
+    "description_en": "Add the department name, research interests, and clinical research focus."
+  },
+  {
+    "id": "department-3",
+    "name": "拟合作科室 03",
+    "unit": "单位待确认",
+    "description": "填写科室正式名称、研究方向和临床研究特色。",
+    "members": [],
+    "name_en": "Proposed Clinical Department 03",
+    "unit_en": "Affiliation pending confirmation",
+    "description_en": "Add the department name, research interests, and clinical research focus."
+  },
+  {
+    "id": "department-4",
+    "name": "拟合作科室 04",
+    "unit": "单位待确认",
+    "description": "填写科室正式名称、研究方向和临床研究特色。",
+    "members": [],
+    "name_en": "Proposed Clinical Department 04",
+    "unit_en": "Affiliation pending confirmation",
+    "description_en": "Add the department name, research interests, and clinical research focus."
+  },
+  {
+    "id": "department-5",
+    "name": "拟合作科室 05",
+    "unit": "单位待确认",
+    "description": "填写科室正式名称、研究方向和临床研究特色。",
+    "members": [],
+    "name_en": "Proposed Clinical Department 05",
+    "unit_en": "Affiliation pending confirmation",
+    "description_en": "Add the department name, research interests, and clinical research focus."
+  },
+  {
+    "id": "department-6",
+    "name": "拟合作科室 06",
+    "unit": "单位待确认",
+    "description": "填写科室正式名称、研究方向和临床研究特色。",
+    "members": [],
+    "name_en": "Proposed Clinical Department 06",
+    "unit_en": "Affiliation pending confirmation",
+    "description_en": "Add the department name, research interests, and clinical research focus."
+  }
+]
